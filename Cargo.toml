@@ -1,0 +1,8 @@
+[package]
+name = "pembagi-tagihan"
+version = "0.1.0"
+edition = "2021"
+description = "CLI Rust pembagi tagihan patungan berbahasa Indonesia"
+license = "MIT"
+
+[dependencies]
