@@ -61,3 +61,7 @@ cargo test
 ## Lisensi
 
 MIT
+
+## Versi Android
+
+Pembagi Tagihan juga tersedia sebagai aplikasi Android. Unduh APK dari [GitHub Releases](https://github.com/indonlol123/pembagi-tagihan/releases/latest), lalu pasang berkas `pembagi-tagihan-v1.0.0.apk`. Kode sumber Android dan cara build ulang ada di folder [`android/`](android/).
